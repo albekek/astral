@@ -1,0 +1,263 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: rgb(185, 229, 255);
+    color: #333;
+}
+
+nav.top {
+    background-color: #fcfcfc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    color: white;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #003366;
+}
+
+.top-links li {
+    list-style: none;
+    display: inline;
+    margin-left: 1.5rem;
+}
+
+.top-links a {
+    color: #003366;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.top-links a:hover {
+    text-decoration: underline;
+}
+
+.back {
+    background: url('turki.jpg') no-repeat center center/cover;
+    padding: 7rem 2rem;
+    color: white;
+    text-align: center;
+}
+
+.back h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.back p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.search-box {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+form.search-form {
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+form.search-form input[type="text"],
+form.search-form input[type="date"] {
+    flex: 1 1 140px;
+    padding: 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+form.search-form button {
+    flex: 1 1 140px; 
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    background-color: #0073e6;
+    color: white;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form.search-form button.logout {
+    background-color: #cc0000;
+}
+
+form.search-form button:hover {
+    background-color: #005bb5;
+}
+
+form.search-form button.logout:hover {
+    background-color: #990000;
+}
+
+.destinations {
+    background-color: #f0f4ff;
+    padding: 2rem 1rem;
+    max-width: 100%;
+    margin: 2rem auto;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.destinations h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.destination-grid {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.destination-card,
+.flight-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    flex: 1 1 220px;
+    max-width: 100%;
+    cursor: default;
+    transition: transform 0.2s ease;
+}
+
+.destination-card:hover,
+.flight-card:hover {
+    transform: translateY(-5px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 1rem;
+    text-align: center;
+}
+
+.card-info h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.card-info p {
+    margin: 0.25rem 0 0;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+
+.flight-info {
+    padding: 1rem;
+}
+
+.user-greet {
+    padding: 1rem 2rem;
+    background: #f7f9fc;
+    max-width: 900px;
+    margin: 1rem auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-greet span {
+    font-weight: 600;
+    color: #003366;
+}
+
+.logout-link {
+    color: #cc0000;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.flight-card>.flight-info h3 {
+    margin: 0 0 0.5rem 0;
+    color: #0073e6;
+}
+
+.flight-card form {
+    margin-top: 0.7rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.flight-card input[type="number"] {
+    width: 50px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.book-btn {
+    background: #0073e6;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.book-btn:hover {
+    background: #005bb5;
+}
+
+.empty-message {
+    text-align: center;
+    color: #777;
+    padding: 1rem 0;
+}
+
+.result-container {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    max-width: 450px;
+    text-align: center;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+a.button {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #0073e6;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+a.button:hover {
+    background-color: #005bb5;
+}
